@@ -85,17 +85,23 @@ Create a recipe by providing a title, meal type, photos, ingredients, and option
 
 <img width="292.5" height="650" alt="Recipe form" src="docs/readme-screenshots/03-recipe-form.png" />
 
+## Text Recognition
+
+Select an area to extract ingredients from a photo to easily add them later to the shopping list.
+
+<img width="292.5" height="650" alt="Scan ingredients" src="docs/readme-screenshots/04-scan-ingredients.png" /> <img width="292.5" height="650" alt="Recognized ingredients" src="docs/readme-screenshots/05-recognized-ingredients.png" />
+
 ## Shopping List
 
 Create shopping list and track ingredients which you already have.
 
-<img width="292.5" height="650" alt="Shopping list" src="docs/readme-screenshots/04-shopping-list.png" />
+<img width="292.5" height="650" alt="Shopping list" src="docs/readme-screenshots/06-shopping-list.png" />
 
 ## Settings
 
 Choose the image quality used when saving recipe photos.
 
-<img width="292.5" height="650" alt="Settings" src="docs/readme-screenshots/05-settings.png" />
+<img width="292.5" height="650" alt="Settings" src="docs/readme-screenshots/07-settings.png" />
 
 ---
 
