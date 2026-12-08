@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Photo Recipes — generated from the iOS Localizable.xcstrings -->
+<resources>
+
+    <!-- Tabs -->
+    <string name="tab_title_recipes">Recepty</string>
+    <string name="tab_title_settings">Nastavení</string>
+    <string name="tab_title_shopping_list">Nákupní seznam</string>
+
+    <!-- Common -->
+    <string name="common_about">O aplikaci</string>
+    <string name="common_accept">Přijmout</string>
+    <string name="common_camera">Fotoaparát</string>
+    <string name="common_cancel">Zrušit</string>
+    <string name="common_delete">Smazat</string>
+    <string name="common_done">Hotovo</string>
+    <string name="common_error">Chyba</string>
+    <string name="common_ingredients">Ingredience</string>
+    <string name="common_no">Ne</string>
+    <string name="common_notes">Poznámky</string>
+    <string name="common_ok">OK</string>
+    <string name="common_photo_gallery">Fotogalerie</string>
+    <string name="common_save">Uložit</string>
+    <string name="common_search">Hledat</string>
+    <string name="common_text">Text</string>
+    <string name="common_title">Název</string>
+    <string name="common_try_again">Zkusit znovu</string>
+    <string name="common_version">Verze</string>
+    <string name="common_yes">Ano</string>
+
+    <!-- Meal types -->
+    <string name="meal_type_breakfast">Snídaně</string>
+    <string name="meal_type_dessert">Dezert</string>
+    <string name="meal_type_in_cart">V košíku</string>
+    <string name="meal_type_main_dish">Hlavní jídlo</string>
+    <string name="meal_type_other">Ostatní</string>
+    <string name="meal_type_salad">Salát</string>
+    <string name="meal_type_snack">Svačina</string>
+    <string name="meal_type_soup">Polévka</string>
+
+    <!-- Recipe list -->
+    <string name="recipe_list_no_recipes_yet">Zatím žádné recepty</string>
+    <string name="recipe_list_tap_plus_button">Klepnutím na tlačítko + přidáte svůj první recept</string>
+    <string name="recipe_list_title_recipes">Recepty</string>
+
+    <!-- Recipe form -->
+    <string name="add_new_recipe_add_cover_photo">Přidat titulní fotku</string>
+    <string name="add_new_recipe_add_photos">Přidat fotky</string>
+    <string name="add_new_recipe_add_recipe">Přidat recept</string>
+    <string name="add_new_recipe_cover_photo">Titulní fotka</string>
+    <string name="add_new_recipe_extract_ingredients">Rozpoznejte ingredience z fotky a snadno si je později přidejte do nákupního košíku.</string>
+    <string name="add_new_recipe_meal_type">Typ jídla</string>
+    <string name="add_new_recipe_notes_placeholder">Sem přidejte poznámky</string>
+    <string name="add_new_recipe_photos">Fotky</string>
+    <string name="add_new_recipe_rescan_photos">Znovu naskenovat fotky</string>
+    <string name="add_new_recipe_textfield_placeholder">např. Špagety carbonara</string>
+    <string name="add_new_recipe_update_recipe">Upravit recept</string>
+    <string name="recipe_form_how_it_works">Jak to funguje?</string>
+
+    <!-- Recipe detail -->
+    <string name="recipe_detail_delete_recipe">Smazat recept</string>
+    <string name="recipe_detail_delete_recipe_confirmation">Opravdu chcete tento recept smazat? Tuto akci nelze vrátit zpět.</string>
+    <string name="recipe_detail_missing_ingredients">Chybějící ingredience</string>
+    <string name="recipe_detail_need_scan_ingredients">Nejprve musíte naskenovat ingredience z receptu. Chcete to udělat nyní?</string>
+
+    <!-- Photo source sheet -->
+    <string name="sheet_select_photo_source">Vyberte zdroj fotky</string>
+
+    <!-- OCR / text recognition -->
+    <string name="alert_edit_item">Upravit položku</string>
+    <string name="alert_edit_message">Upravte rozpoznaný text</string>
+    <string name="shopping_text_adjust_area">Upravte oblast výběru a klepnutím na Rozpoznat extrahujte položky</string>
+    <string name="shopping_text_adjusting_area">Zkuste upravit oblast výběru</string>
+    <string name="shopping_text_no_text_found">Nebyl nalezen žádný text</string>
+    <string name="shopping_text_recognize_text">Rozpoznat text</string>
+    <string name="shopping_text_recognized_items">Rozpoznané položky</string>
+    <string name="shopping_text_recognizing">Rozpoznávání...</string>
+    <string name="shopping_text_scan_ingreadients">Naskenovat ingredience</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_adjust_area">Upravte oblast tak, aby obsahovala ingredience.</string>
+    <string name="onboarding_cart_button">Tlačítko košíku</string>
+    <string name="onboarding_choose_ingredients">Vyberte, které ingredience budete potřebovat koupit pro přípravu receptu.</string>
+    <string name="onboarding_how_it_works">Jak to funguje</string>
+    <string name="onboarding_recognized_ingredients">Rozpoznané ingredience</string>
+    <string name="onboarding_scan_ingredients">Naskenovat ingredience</string>
+    <string name="onboarding_shopping_list">Nákupní seznam</string>
+    <string name="onboarding_shopping_list_ready">Váš nákupní seznam je připraven!</string>
+    <string name="onboarding_tap_cart_button">Po přidání receptu klepněte na tlačítko košíku na stránce detailu a přidejte ingredience do nákupního seznamu.</string>
+
+    <!-- Shopping list -->
+    <string name="shopping_list_add_items_to_shopping_list">Otevřete libovolný recept a klepnutím na ikonu košíku sem přidáte jeho ingredience.</string>
+    <string name="shopping_list_clear_all">Vymazat vše</string>
+    <string name="shopping_list_clear_all_confirm_title">Chcete vymazat nákupní seznam?</string>
+    <string name="shopping_list_empty_cart">Váš nákupní seznam je prázdný</string>
+    <string name="shopping_list_title">Nákupní seznam</string>
+
+    <!-- Settings -->
+    <string name="settings_image_quality">Kvalita obrázků</string>
+    <string name="settings_image_quality_high">Vysoká</string>
+    <string name="settings_image_quality_regular">Běžná</string>
+    <string name="settings_image_quality_description">Vyberte rozlišení používané při ukládání fotek receptů. Vyšší kvalita zabírá o něco více místa.</string>
+    <string name="settings_rate_app">Ohodnoťte aplikaci!</string>
+    <string name="settings_support">Podpora</string>
+    <string name="settings_title">Nastavení</string>
+
+    <!-- Counters (positional format args) -->
+    <string name="photo_viewer_counter">%1$d / %2$d</string>
+    <string name="ocr_photo_counter">%1$d z %2$d</string>
+    <string name="ocr_selected_counter">%1$d/%2$d vybráno</string>
+</resources>

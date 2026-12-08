@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Photo Recipes — generated from the iOS Localizable.xcstrings -->
+<resources>
+
+    <!-- Tabs -->
+    <string name="tab_title_recipes">Recipes</string>
+    <string name="tab_title_settings">Settings</string>
+    <string name="tab_title_shopping_list">Shopping List</string>
+
+    <!-- Common -->
+    <string name="common_about">About</string>
+    <string name="common_accept">Accept</string>
+    <string name="common_camera">Camera</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_done">Done</string>
+    <string name="common_error">Error</string>
+    <string name="common_ingredients">Ingredients</string>
+    <string name="common_no">No</string>
+    <string name="common_notes">Notes</string>
+    <string name="common_ok">OK</string>
+    <string name="common_photo_gallery">Photo Gallery</string>
+    <string name="common_save">Save</string>
+    <string name="common_search">Search</string>
+    <string name="common_text">Text</string>
+    <string name="common_title">Title</string>
+    <string name="common_try_again">Try Again</string>
+    <string name="common_version">Version</string>
+    <string name="common_yes">Yes</string>
+
+    <!-- Meal types -->
+    <string name="meal_type_breakfast">Breakfast</string>
+    <string name="meal_type_dessert">Dessert</string>
+    <string name="meal_type_in_cart">In Cart</string>
+    <string name="meal_type_main_dish">Main Dish</string>
+    <string name="meal_type_other">Other</string>
+    <string name="meal_type_salad">Salad</string>
+    <string name="meal_type_snack">Snack</string>
+    <string name="meal_type_soup">Soup</string>
+
+    <!-- Recipe list -->
+    <string name="recipe_list_no_recipes_yet">No Recipes Yet</string>
+    <string name="recipe_list_tap_plus_button">Tap the + button to add your first recipe</string>
+    <string name="recipe_list_title_recipes">Recipes</string>
+
+    <!-- Recipe form -->
+    <string name="add_new_recipe_add_cover_photo">Add cover photo</string>
+    <string name="add_new_recipe_add_photos">Add photos</string>
+    <string name="add_new_recipe_add_recipe">Add Recipe</string>
+    <string name="add_new_recipe_cover_photo">Cover Photo</string>
+    <string name="add_new_recipe_extract_ingredients">Extract ingredients from a photo to easily add them to your shopping cart later.</string>
+    <string name="add_new_recipe_meal_type">Meal Type</string>
+    <string name="add_new_recipe_notes_placeholder">Add your notes here</string>
+    <string name="add_new_recipe_photos">Photos</string>
+    <string name="add_new_recipe_rescan_photos">Re-scan Photos</string>
+    <string name="add_new_recipe_textfield_placeholder">e.g. Spaghetti Carbonara</string>
+    <string name="add_new_recipe_update_recipe">Update Recipe</string>
+    <string name="recipe_form_how_it_works">How It Works?</string>
+
+    <!-- Recipe detail -->
+    <string name="recipe_detail_delete_recipe">Delete Recipe</string>
+    <string name="recipe_detail_delete_recipe_confirmation">Are you sure you want to delete this recipe? This action cannot be undone.</string>
+    <string name="recipe_detail_missing_ingredients">Missing Ingredients</string>
+    <string name="recipe_detail_need_scan_ingredients">You need to scan ingredients from a recipe first, do you want to do that now?</string>
+
+    <!-- Photo source sheet -->
+    <string name="sheet_select_photo_source">Select a photo source</string>
+
+    <!-- OCR / text recognition -->
+    <string name="alert_edit_item">Edit Item</string>
+    <string name="alert_edit_message">Edit the recognized text</string>
+    <string name="shopping_text_adjust_area">Adjust the selection area and tap recognize to extract items</string>
+    <string name="shopping_text_adjusting_area">Try adjusting the selection area</string>
+    <string name="shopping_text_no_text_found">No text found</string>
+    <string name="shopping_text_recognize_text">Recognize Text</string>
+    <string name="shopping_text_recognized_items">Recognized Items</string>
+    <string name="shopping_text_recognizing">Recognizing...</string>
+    <string name="shopping_text_scan_ingreadients">Scan Ingredients</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_adjust_area">Adjust the area to fit the ingredients.</string>
+    <string name="onboarding_cart_button">Cart button</string>
+    <string name="onboarding_choose_ingredients">Choose which ingredients you'll need to buy when making the recipe.</string>
+    <string name="onboarding_how_it_works">How It Works</string>
+    <string name="onboarding_recognized_ingredients">Recognized ingredients</string>
+    <string name="onboarding_scan_ingredients">Scan ingredients</string>
+    <string name="onboarding_shopping_list">Shopping list</string>
+    <string name="onboarding_shopping_list_ready">Your shopping list is ready!</string>
+    <string name="onboarding_tap_cart_button">After adding your recipe, tap the cart button on details page to add the ingredients to your shopping list.</string>
+
+    <!-- Shopping list -->
+    <string name="shopping_list_add_items_to_shopping_list">Open any recipe and tap the cart icon to add its ingredients here.</string>
+    <string name="shopping_list_clear_all">Clear All</string>
+    <string name="shopping_list_clear_all_confirm_title">Do you want to clear the shopping list?</string>
+    <string name="shopping_list_empty_cart">Your Shopping List is Empty</string>
+    <string name="shopping_list_title">Shopping List</string>
+
+    <!-- Settings -->
+    <string name="settings_image_quality">Image Quality</string>
+    <string name="settings_image_quality_high">High</string>
+    <string name="settings_image_quality_regular">Regular</string>
+    <string name="settings_image_quality_description">Choose the resolution used when saving recipe photos. Higher quality uses slightly more storage.</string>
+    <string name="settings_rate_app">Rate the App!</string>
+    <string name="settings_support">Support</string>
+    <string name="settings_title">Settings</string>
+
+    <!-- Counters (positional format args) -->
+    <string name="photo_viewer_counter">%1$d / %2$d</string>
+    <string name="ocr_photo_counter">%1$d of %2$d</string>
+    <string name="ocr_selected_counter">%1$d/%2$d selected</string>
+</resources>
